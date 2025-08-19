@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>HTML Presentational and formating Tags:An In-Depth Look</h1>
+    <p>This page an extensive demonstration of various HTML tags specifically designed for text formating and presentation. it highlights how these tags influence  the visual apperance and semantic meaning of content without relying on external CSS.</p>
+    <h2>Text styling and Emphasis tag</h2>
+    <p>These tags are used to apply common text style like bold,italic,underline,and to convey different levels of emphasis or semantic meaning.</p>
+    <h3>Bold and strong emphasis</h3>
+    <p>This sentence contain text that is rendered in a <b>bold</b>front style using the b tag. <br>
+         The b tag is typically used for visually bolding text without adding any special semantic importance.conversely, this sentance has text that conveys <b>strong importance</b> using the strong tag. <br>
+         While it often renders as bold , its primary purpose is to indicate that the content is of greater importanceor seriousness.</p>
+    <h3>Italic and Emphasis</h3>
+    <p>Here, we have that is displayed in an <i>italic</i>. The i tag is use generally used for text that needs to stand out visually, such as technicalterms, foreign words, or thoughts <br>
+    This sentance showscase text that is <em>emphasized</em>using the em tag.The em tag adds semantic emphasis, implying that the content should or pronounced differently. <br>
+For instance,use em when you want to emphasize a word in a sentance to change its meaning,and i for title of work or scientific names.</p>
+     <h3>underlined and inserted Text</h3>
+     <p>This text is <u>underlined</u>using the u tag. historically,this was used for visual underlining, but it's now often often discouraged for non-hyperlink text to avoid confusion.It can be used to respresent text that is unarticulated but explicity rendered as if underlined,such as misspellings. <br>
+    This text is <u>inserted</u>using the ins tag. This tag semantically indicates contant that has ben added to a documents, often rendered with an underlined. <br>
+You can also specify a datetime attribute for ins to indicate when the content was inserted:<u>New content added on jan 15,2023.</u> </p> 
+     <h3>Strikethrough and Deleted  Text</h3>
+     <p>This text is <s>struck through</s> using the  s tag. This tag indicates content that is no longer accurate or revelent, but should not be removed from the document. it's purely Presentational. <br>
+    This text is <s>deleted</s> using the del tag. This tag semantically indicates content that has been removed from a document, often rendered with a strikethrough. <br>
+Similar to ins, del can also have a detetime attribute:<s>Old price:$29.99</s>New price:$24.99.</p>
+     <h3>Subscript and superscript</h3>
+     <p>Chemical formulas often use subscript, like H<sub>2</sub>O(Water)where the '2' is a sub element. <br>
+Mathematical expression or ordinal indicator use superscript, such as E=mc<sup>2</sup> or 10<sup>th</sup>, Where the and 'th' are sup elements.</p>
+     <h3>Marked (Highlighted) Text</h3>
+     <p>the mark tag is used to <mark>highlight</mark> or mark text that is of particular relevence in the context of the surrounding content, often rendered with a Yellow background.</p>
+     <h3>Small Text </h3>
+     <p>This is normal text, and this is <small>small text</small> using the small tag. it typically respresent side comments,copyright, or legal disclaimers.</p>
+     <h3>Cited Work</h3>
+     <p>The cite is used to denote the title of of a work. For example, as famously quoted from <i>Hamlet</i> by shakespeare, "To be or not to be , that is the question." <br>
+    Another example: The theory was first proposed in <i>On the Origin of species</i></p>
+     <h3>Code, variable, and preformatted Text</h3>
+     <p>These tags are crucial for displaying programming code, user input, sample output, and preserving text formating.</p>
+     <h3>Code snippets</h3>
+     <p>For inline code,use the code tag. For example, to print "Hello, World!" in python,you would use print ("Hello, world!"). <br>
+        When defining a function in javascript:<small>function greet() { console . log("hi!"); }</small></p>
+     <h3>Keyboard Input</h3>
+     <p>The kbd tag indicates user input, typically from a keyboard. To save a document, press Ctrl + s. <br>
+    To open the task manager on Windows, press ctrl + <small>Shift + ESC.  </p>  
+     <h3>Sample Output</h3>
+     <p>The same tag represents sample output from a computer program. If the command fails, You might see: <small>Premission denied</small>. <br>
+       After a successful compilation, the console might display: <small>Build successful(0 warning, 0 errors</small>. </p> 
+     <h3>Variables</h3>
+     <p>The var tag is used to define a variable in a mathematical exptression or programming content. In the formula for the area of a circle,A=<var>2</var>,a represents the area and represents the radius. <br>
+    Another example:Let <var>x</var>be the number of apples.</p>
+     <h3>preformatted Text</h13>
+     <P>The pre tag preserves Whitespace and line breaks exactly as they are written in the HTMLsource code, making it idealfor displaying code blocks or ASCII art. <br>
+    <pre>function example(data) {
+             if (data === null) { <br>
+                return "No data";<br>
+             } <br>
+                This is a simple <br>
+                 multi-line <br>
+                 qqtext block.</P></pre>
+    <h3>Quotes and Blockquotes</h3>
+    <p>These tags are used for quoting text from other sources, distingushing between short inline quotes and longer, block-level quotes.</p>
+    <h3>Short Quotes</h3>
+    <p>The q tag is used for short, inline quotations. My friend said, "I'llbe there in five minutes!" before hanging up. <br>
+    Another comman phaase is, "Actions speak louder than words."</p>
+    <h3>Blockquote></h3>
+    <p>The blockquotes tag is used for longer quotation that are typically displayed as a block. it often include a citation. <br>
+    "Two roads diverged ina yellow wood, And sorry  I could not travel both A be one traveler, long I stood And looked down one as I could To where it bent in the undergrowth;" <br>
+<blockquote >___ Robert Frost, The Road Not Taken</blockquote> <br>
+This blockquote demonstrates how a larger section of quoted text is rendered, typically with indentation, and can include a citation using the cite tag.</p>
+<h3>Semantic Text Elenent</h3>
+<p>These tags add specific semantic meaning to text, Which  can be useful for accessibility, search engines, and more precise data representation.</p>
+<h3>Abbreviation and acronyms</h3>
+<p>The abbr tag is standard HTML tag used to define both **abbreviations**and**acronyms**.it's important for providing the full, expanded form of a shortened word or phase, which helps with accessibility and search engine optimization. <br>
+You use the <per>tittle</per> attribute to provide the full description.When a user hovers over the abbreviated text, the full form usually appears as a tooltip. <br>
+You use the <per>tittle</per> attribute to provide the full description. When a user hovers over the abbreviated text, the full form usually appears as a tooltip. <br>
+For example: <abbr title="">HTML</abbr> is the standard markup language for crating Web pages. This applies to acronyms too, like <abbr title="Cascading style sheets">CSS</abbr> <br>
+The older acronym tag was used specifically for acronyms, but it has benn deprecated in HTML5. The abbr tag should now be used for all types of abbreviation, including acronyms, to maintain modern web standard. <br>
+Another example:  The <abbr title="">WHO</abbr> is a specialised agency of the United Nation, and <abbr title="">NATO</abbr> is a militry alliance.</p>
+<h3>Address</h3>
+<p>The address tag define contact information for the auther/owner of a document or an article. <br>
+<address>Written by John Doe. <br>
+Visit us at: <br>
+123 Web street, suite 456 <br>
+Internet City, IC 78901 <br>
+USA <br>
+Email: <a href="">johndoe@example.com</a></address></p>
+<h3>Definition Term</h3>
+<p>The dfn tag is used to indicate the defining instance of a term. For example,HTML is the standard markup language for creating web pages.</p>
+<h3>time</h3>
+<p>The time tag represents a specific period in time. The event starts at 7:00PM on august 1st, 2024. <br>
+My birthday is on May 20th.</p>
+<h3>Structural Elements for content Flow </h3>
+<p>These tags help organize content and control basic document flow.</p>
+<h3>Horizontal Rule </h3>
+<p>The hr tag create a thematic break in content, often renderd as a horizontal line. <br>
+Above this line is one section of contant. <br>
+Below this line is another section of content, separated by a horizantal rule.</p>
+<h3>Line Break</h3>
+<p>The br tag create a line break,forcing the text to the next line without starting a new paragraph.</p>
+       
+
+
+<h3>HTML Entities and Special characters</h3>
+<h2>HTML Entities</h2>
+<li>Less than sign: &lt;</li> 
+ <li>Greater than sign: &gt;</li>
+ <li>Ampersand: &amp;</li>
+ <li>Copyright symbol: &copy;</li>
+ <li>Registered trademark: &reg;</li>
+ <li>Non-breaking space: This text has&nbsp;&nbsp;&nbsp;extra spaces</li>
+ <li>Euro symbol: &euro;</li>
+ <li>Pound symbol: &pound;</li>
+ </ul>
+
+<h2>HTML Hexadecimal Code</h2>
+      <li>Copyright symbol: &copy;</li>
+      <li>Registered trademark: &reg;</li>
+      <li>Heart symbol: &hearts;</li>
+      <li>Start symbol: &star;</li>
+       
+<h2>Title Tag</h2>
+<p>The title of this page is set in the browser tab.</p>
+
+<h2>Logo/Icon(Favicon)</h2>
+ <pre>&lt;link rel="icon" href="./images/fav.png" type="image/png"&gt;</pre>
+
+ <h3>Demonstrating Types of Links in HTML</h3>
+ <small>Internal links navigate to different sections without the *same* webpage.</small>
+ <p><a href="">Go to selection 1</a></p>
+    <p><a href="">Go to selection 2</a></p>
+    <p><a href="">Go to selection 3</a></p>
+
+    <h2>External Links</h2>
+    <p>Intrnal links nagative to different websites or web pages outside of the current domain. </p>
+
+<h1>Ordered and Nested Ordered Lists</h1>
+
+  <h2>Simple Ordered List</h2>
+  <p>This is a basic ordered list:</p>
+  <ol>
+    <li>First item</li>
+    <li>Second item</li>
+    <li>Third item</li>
+    <li>Fourth item</li>
+  </ol>
+<h2>Nested Ordered List</h2>
+<p>This demonstrates an ordered list containing another ordered list:</p>
+<ol>
+  <li>Main Item A
+    <ol>
+      <li>Sub-item A.1</li>
+      <li>Sub-item A.2</li>
+     </ol>
+    </li>
+  <li>Main Item B
+     <ol>
+      <li>Sub-item B.1</li>
+      <li>Sub-item B.2</li>
+      <li>Sub-item B.3</li>
+      </ol>
+    </li>
+   <li>Main Item C</li>
+  </ol>
+
+<h1>Unordered and Nested Unordered Lists</h1>
+
+<h2>Simple Unordered List</h2>
+<p>This is a basic unordered list:</p>
+  <ul>
+    <li>Item One</li>
+    <li>Item Two</li>
+    <li>Item Three</li>
+    <li>Item Four</li>
+  
+
+<h2>Nested Unordered List</h2>
+  <p>This demonstrates an unordered list containing another unordered list:</p>
+  <ul>
+    <li>Main Category 1
+      <ul>
+        <li>Sub-category 1.1</li>
+        <li>Sub-category 1.2</li>
+      </ul>
+    </li>
+    <li>Main Category 2
+      <ul>
+        <li>Sub-category 2.1</li>
+        <li>Sub-category 2.2</li>
+        <li>Sub-category 2.3</li>
+      </ul>
+    </li>
+    <li>Main Category 3</li>
+
+<h1>Definition and Nested Definition Lists</h1>
+
+<h2>Simple Definition List</h2>
+<p>This is a basic definition list:</p>
+
+  <dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language. The standard markup language for creating web pages.</dd>
+
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets. Used for describing the presentation of a document written in HTML.</dd>
+
+    <dt>JavaScript</dt>
+    <dd>A programming language that enables interactive web pages.</dd>
+  </dl>
+
+  <h2>Nested Definition List</h2>
+  <p>This demonstrates a definition list containing another definition list within a definition description:</p>
+
+  <dl>
+    <dt>Web Technologies</dt>
+    <dd>
+      A collection of tools and languages used to build websites and web applications.
+      <dl>
+        <dt>Frontend</dt>
+        <dd>Technologies that run in the user's browser, responsible for the user interface and experience.
+          <dl>
+            <dt>HTML</dt>
+            <dd>Structure of content.</dd>
+            <dt>CSS</dt>
+            <dd>Styling and layout.</dd>
+            <dt>JavaScript</dt>
+            <dd>Interactivity.</dd>
+          </dl>
+        </dd>
+
+        <dt>Backend</dt>
+        <dd>Technologies that run on the server, handling data storage, logic, and security.</dd>
+      </dl>
+    </dd>
+
+    <dt>Databases</dt>
+    <dd>Organized collections of data.</dd>
+  </dl>
+    
+<h1>Demonstration of HTML Lists and Their Attributes</h1>
+
+<h2>Ordered Lists (&lt;ol&gt;)</h2>
+<p>Ordered lists are used for items that need to be in a specific sequence. They have attributes to control their numbering style and starting point.</p>
+
+<h3>Default Ordered List (type="1")</h3>
+  <ol>
+    <li>First dafault item</li>
+    <li>Second dafault item</li>
+    <li>Third dafault item</li>
+  </ol>
+
+<h3>Ordered List with <code>type="I"</code> attribute (Roman Numerals)</h3>
+  <ol type="I">
+    <li>First Roman numeral item</li>
+    <li>Second Roman numeral item</li>
+    <li>Third Roman numeral item</li>
+  </ol>
+
+<h3>Ordered List with <code>type="a"</code> attribute (Lowercase Letters)</h3>
+  <ol type="a">
+    <li>First Lowercase letter item</li>
+    <li>Second Lowercase letter  item</li>
+    <li>Third Lowercase letter  item</li>
+  </ol>
+
+
+<h3>Ordered List with <code>start</code> attribute</h3>
+  <ol start="5">
+    <li>Start from five</li>
+    <li>Six</li>
+    <li>Seven</li>
+  </ol>
+
+<h3>Ordered List with <code>reversed</code> attribute</h3>
+  <ol reversed>
+    <li>Count down from the last item</li>
+    <li>second to last</li>
+    <li>Last item</li>
+  </ol>
+
+<h3>Nested Ordered List with Mixed Attributes</h3>
+  <ol type="A">
+    <li>Main Task 1
+      <ol type="i" start="2">
+        <li>Sub-task 1.1 (starts from 'iii')</li>
+        <li>Sub-task 1.2</li>
+      </ol>
+    </li>
+    <li>Main Task 2
+      <ol type="1">
+        <li>Sub-task 2.1(reverserd numbering</li>
+        <li>Sub-task 2.2</li>
+      </ol>
+    </li>
+    <li>Main Task 3</li>
+  </ol>
+
+  <!-- Unordered Lists Section -->
+<h2>Unordered Lists (&lt;ul&gt;)</h2>
+<p>Unordered lists are used for items when the order does not matter. The <code>type</code> attribute for <code>&lt;ul&gt;</code> ("disc", "circle", "square") is deprecated in HTML5. Browsers usually render them with different bullet styles automatically.</p>
+
+<h3>Default Unordered List (usually disc)</h3>
+  <ul>
+    <li>Item A</li>
+    <li>Item B</li>
+    <li>Item C</li>
+    
+  </ul>
+
+<h3>Nested Unordered Lists</h3>
+  <ul>
+    <li>Category Alpha
+      <ul>
+        <li>Sub-category Alpha-1</li>
+        <li>Sub-category Alpha-2</li>
+      </ul>
+    </li>
+    <li>Category Beta
+      <ul>
+        <li>Sub-category Beta-1</li>
+        <li>Sub-category Beta-2</li>
+        <li>Sub-category Beta-3</li>
+      </ul>
+    </li>
+    <li>Category Gamma</li>
+  </ul>
+
+  <!-- Definition Lists Section Title -->
+<h2>Definition Lists (&lt;dl&gt;)</h2>
+
+
+
+  
+<h1>Demonstration of Basic HTML Tables</h1>
+
+<h2>Generic Data Table</h2>
+  <table>
+    <tr>
+     <th>Header 1</th>
+     <th>Header 2</th>
+     <th>Header 3</th>
+    </tr>
+    <tr>
+     <td>Row 1, Cell 1</td>
+     <td>Row 1, Cell 2</td>
+     <td>Row 1, Cell 3</td>
+    </tr>
+    <tr>
+     <td>Row 2, Cell 1</td>
+     <td>Row 2, Cell 2</td>
+     <td>Row 2, Cell 3</td>
+    </tr>
+    <tr>
+     <td>Row 3, Cell 1</td>
+     <td>Row 3, Cell 2</td>
+     <td>Row 3, Cell 3</td>
+    </tr>
+    <tr>
+     <td>Row 4, Data A</td>
+     <td>Row 4, Data B</td>
+     <td>Row 4, Data C</td>
+    </tr>
+    <tr>
+     <td>Row 5, Item X</td>
+     <td>Row 5, Item Y</td>
+     <td>Row 5, Item Z</td>
+    </tr>
+    <tr>
+     <td>Row 6, Value P</td>
+     <td>Row 6, Value Q</td>
+     <td>Row 6, Value R</td>
+    </tr>
+  </table>
+
+<h2>Employee Data Table</h2>
+  <table>
+    <tr>
+     <th>Employee ID</th>
+     <th>Name</th>
+     <th>Department</th>
+     <th>Salary</th>
+    </tr>
+    <tr>
+     <td>EMP001</td>
+     <td>Alice Smith</td>
+     <td>HR</td>
+     <td>35000</td>
+    </tr>
+    <tr>
+     <td>EMP002</td>
+     <td>Bob Johnson</td>
+     <td>Engineering</td>
+     <td>70000</td>
+    </tr>
+    <tr>
+     <td>EMP003</td>
+     <td>Charlie Brown</td>
+     <td>Marketing</td>
+     <td>66000</td>
+    </tr>
+    <tr>
+     <td>EMP004</td>
+     <td>Diana Prince</td>
+     <td>Sales</td>
+     <td>62000</td>
+    </tr>
+  </table>
+
+<h2>Student Data Table</h2>
+  <table>
+    <tr>
+     <th>Student ID</th>
+     <th>Name</th>
+     <th>Grade</th>
+     <th>Major</th>
+    </tr>
+    <tr>
+     <td>STU101</td>
+     <td>Emily White</td>
+     <td>10</td>
+     <td>Science</td>
+    </tr>
+    <tr>
+     <td>STU102</td>
+     <td>Frank Green</td>
+     <td>11</td>
+     <td>Arts</td>
+    </tr>
+    <tr>
+     <td>STU103</td>
+     <td>Grace Hall</td>
+     <td>9</td>
+     <td>Math</td>
+    </tr>
+    <tr>
+     <td>STU104</td>
+     <td>Henry King</td>
+     <td>12</td>
+     <td>Computer Science</td>
+    </tr>
+  </table>
+
+<h2>Weekly Timetable Table</h2>
+  <table>
+    <tr>
+     <th>Time</th>
+     <th>Monday</th>
+     <th>Tuesday</th>
+     <th>Wednesday</th>
+     <th>Thursday</th>
+     <th>Friday</th>
+    </tr>
+    <tr>
+     <td>9:00 AM</td>
+     <td>Math</td>
+     <td>Science</td>
+     <td>Math</td>
+     <td>History</td>
+     <td>Art</td>
+    </tr>
+    <tr>
+     <td>10:00 AM</td>
+     <td>English</td>
+     <td>Math</td>
+     <td>English</td>
+     <td>Science</td>
+     <td>Music</td>
+    </tr>
+    <tr>
+     <td>11:00 AM</td>
+     <td>Break</td>
+     <td>Break</td>
+     <td>Break</td>
+     <td>Break</td>
+     <td>Break</td>
+    </tr>
+    <tr>
+     <td>11:30 AM</td>
+     <td>History</td>
+     <td>Art</td>
+     <td>Science</td>
+     <td>Math</td>
+     <td>English</td>
+    </tr>
+  </table>
+
+
+<h1>Demonstration of Tables with Border Attribute</h1>
+
+<h2>Weekly Timetable</h2>
+  <table border="1">
+    <tr>
+      <th>Time</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+    </tr>
+    <tr>
+      <td>9:00 AM</td>
+      <td>Math</td>
+      <td>Science</td>
+      <td>Math</td>
+      <td>History</td>
+      <td>Art</td>
+    </tr>
+    <tr>
+      <td>10:00 AM</td>
+      <td>English</td>
+      <td>Math</td>
+      <td>English</td>
+      <td>Science</td>
+      <td>Music</td>
+    </tr>
+    <tr>
+      <td>11:00 AM</td>
+      <td>Break</td>
+      <td>Break</td>
+      <td>Break</td>
+      <td>Break</td>
+      <td>Break</td>
+    </tr>
+    <tr>
+      <td>11:30 AM</td>
+      <td>History</td>
+      <td>Art</td>
+      <td>Science</td>
+      <td>Math</td>
+      <td>English</td>
+    </tr>
+    <tr>
+      <td>12:30 PM</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+      <td>Lunch</td>
+    </tr>
+  </table>
+
+<h2>Daily Schedule</h2>
+  <table border="1">
+    <tr>
+      <th>Time Slot</th>
+      <th>Activity</th>
+    </tr>
+    <tr>
+      <td>7:00 AM - 8:00 AM</td>
+      <td>Wake up & Breakfast</td>
+    </tr>
+    <tr>
+      <td>8:00 AM - 9:00 AM</td>
+      <td>Commute to Work</td>
+    </tr>
+    <tr>
+      <td>9:00 AM - 12:00 PM</td>
+      <td>Work Session 1</td>
+    </tr>
+    <tr>
+      <td>12:00 PM - 1:00 PM</td>
+      <td>Lunch Break</td>
+    </tr>
+    <tr>
+      <td>1:00 PM - 5:00 PM</td>
+      <td>Work Session 2</td>
+    </tr>
+    <tr>
+      <td>5:00 PM - 6:00 PM</td>
+      <td>Commute Home</td>
+    </tr>
+    <tr>
+      <td>6:00 PM - 7:00 PM</td>
+      <td>Dinner</td>
+    </tr>
+    <tr>
+      <td>7:00 PM - 10:00 PM</td>
+      <td>Leisure & Hobbies</td>
+    </tr>
+    <tr>
+      <td>10:00 PM onwards</
+
+
+          
+<h1>Demonstration of Table Cellspacing and Cellpadding</h1>
+
+<h3>Table 1: Default Spacing (no attributes)</h3>
+  <table border="1">
+    <tr>
+      <th>Header 1</th>
+      <th>Header 2</th>
+    </tr>
+    <tr>
+      <td>Data 1.1</td>
+      <td>Data 1.2</td>
+    </tr>
+    <tr>
+      <td>Data 2.1</td>
+      <td>Data 2.2</td>
+    </tr>
+  </table>
+
+<h3>Table 2: Cellspacing</h3>
+<p>This table has a <strong>cellspacing</strong> of 10 pixels.</p>
+  <table border="1" cellspacing="10">
+    <tr>
+      <th>Item</th>
+      <th>Quantity</th>
+    </tr>
+    <tr>
+      <td>Apples</td>
+      <td>50</td>
+    </tr>
+    <tr>
+      <td>Oranges</td>
+      <td>30</td>
+    </tr>
+  </table>
+
+<h3>Table 3: Cellpadding</h3>
+<p>This table has a <strong>cellpadding</strong> of 15 pixels.</p>
+  <table border="1" cellpadding="15">
+    <tr>
+      <th>Product</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Laptop</td>
+      <td>$1200</td>
+    </tr>
+    <tr>
+      <td>Mouse</td>
+      <td>$25</td>
+    </tr>
+  </table>
+
+<h3>Table 4: Cellspacing and Cellpadding</h3>
+<p>This table uses both attributes.</p>
+  <table border="1" cellspacing="10" cellpadding="10">
+    <tr>
+      <th>Day</th>
+      <th>Task</th>
+    </tr>
+    <tr>
+      <td>Monday</td>
+      <td>Code Review</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>Meeting Prep</td>
+    </tr>
+  </table>
+
+
+  
+<h1>Demonstration of Table Rowspan and Colspan Attributes</h1>
+
+<h3>Table 1: Colspan Examples</h3>
+  <table border="1">
+    <tr>
+      <th>Full Name</th>
+      <th>Age</th>
+      <th>City</th>
+    </tr>
+    <tr>
+      <td>John Doe</td>
+      <td>30</td>
+      <td>New York</td>
+    </tr>
+    <tr>
+      <td>Jane Smith</td>
+      <td>25</td>
+      <td>London</td>
+    </tr>
+    <tr>
+      <td>Michael Jordan</td>
+      <td>60</td>
+      <td>Chicago</td>
+    </tr>
+    <tr>
+      <td>Emily White</td>
+      <td>35</td>
+      <td>Paris</td>
+    </tr>
+    <tr>
+      <td colspan="3">Total Participants: 4</td>
+    </tr>
+  </table>
+
+<h3>Table 2: Rowspan Examples</h3>
+  <table border="1">
+    <tr>
+      <th>Department</th>
+      <th>Employee</th>
+      <th>Role</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td rowspan="2">Engineering</td>
+      <td>Alice</td>
+      <td>Software Engineer</td>
+      <td>Active</td>
+    </tr>
+    <tr>
+      <td>Bob</td>
+      <td>DevOps Engineer</td>
+      <td>Active</td>
+    </tr>
+    <tr>
+      <td rowspan="2">Marketing</td>
+      <td>Charlie</td>
+      <td>QA Tester</td>
+      <td>On Leave</td>
+    </tr>
+    <tr>
+      <td>Diana</td>
+      <td>Marketing Manager</td>
+      <td>Active</td>
+    </tr>
+    <tr>
+      <td rowspan="2">HR</td>
+      <td>Eve</td>
+      <td>Content Creator</td>
+      <td>Active</td>
+    </tr>
+    <tr>
+      <td>Frank</td>
+      <td>HR Specialist</td>
+      <td>Active</td>
+    </tr>
+  </table>
+
+<h3>Table 3: Combined Rowspan and Colspan</h3>
+  <table border="1">
+    <tr>
+      <th colspan="4">Academic Performance Report</th>
+    </tr>
+    <tr>
+      <th rowspan="2">Student Name</th>
+      <th colspan="2">Semester 1</th>
+      <th rowspan="2">Overall Grade</th>
+    </tr>
+    <tr>
+      <th>Math</th>
+      <th>Science</th>
+    </tr>
+    <tr>
+      <td>Alice</td>
+      <td>B+</td>
+      <td>A</td>
+      <td>A-</td>
+    </tr>
+    <tr>
+      <td>Bob</td>
+      <td>C</td>
+      <td>B-</td>
+      <td rowspan="2">B (Passed all subjects)</td>
+    </tr>
+    <tr>
+      <td>Charlie</td>
+      <td>A-</td>
+      <td>A</td>
+    </tr>
+    <tr>
+      <td colspan="4">End of Report</td>
+    </tr>
+  </table>
+
+
+
+
+      
